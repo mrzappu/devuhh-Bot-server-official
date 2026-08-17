@@ -4,6 +4,12 @@ node_modules/
 # Environment variables (secrets)
 .env
 
+# Databases
+devu.db
+devu.db-journal
+devu.db-shm
+devu.db-wal
+
 # Large temporary files or unrelated GIFs in root
 /*.gif
 !public/banner.gif
