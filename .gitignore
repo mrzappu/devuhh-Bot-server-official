@@ -4,8 +4,7 @@ node_modules/
 # Environment variables (secrets)
 .env
 
-# Databases
-devu.db
+# Databases (only ignore temporary SQLite journals/logs, track devu.db itself)
 devu.db-journal
 devu.db-shm
 devu.db-wal
