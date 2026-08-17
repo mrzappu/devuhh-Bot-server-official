@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets)
+.env
+
+# Large temporary files or unrelated GIFs in root
+/*.gif
+!public/banner.gif
+
+# OS generated files
+.DS_Store
+Thumbs.db
